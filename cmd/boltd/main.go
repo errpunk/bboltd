@@ -6,8 +6,8 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/boltdb/bolt"
-	"github.com/boltdb/boltd"
+	"github.com/errpunk/bboltd"
+	bolt "go.etcd.io/bbolt"
 )
 
 func main() {
